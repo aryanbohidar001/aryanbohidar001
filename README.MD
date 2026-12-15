@@ -9,7 +9,7 @@
 
   [![LinkedIn Badge](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com)
   [![GitHub Badge](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com)
-  [![Portfolio Badge](https://img.shields.io/badge/Portfolio-255E69?style=for-the-badge&logo=react&logoColor=white)](https://yourportfolio.com)
+  [![Portfolio Badge](https://img.shields.io/badge/Portfolio-255E69?style=for-the-badge&logo=react&logoColor=white)](https://aryanbohidar.netlify.app)
 
 </div>
 
@@ -20,7 +20,7 @@
 - 🔭 I’m currently working on **Full-Stack Development Projects**
 - 🌱 I’m currently learning **Advanced System Architecture & Cloud Technologies**
 - 💬 Ask me about **Web Development, JavaScript, Python, and Software Architecture**
-- 📫 How to reach me: **your.email@example.com**
+- 📫 How to reach me: **aryanbohidar.netlify.app**
 
 ---
 
